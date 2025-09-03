@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "2.form-trigger",
-    "slug": "2.form-trigger",
+    "name": "form-trigger",
+    "slug": "form-trigger",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
